@@ -1,0 +1,13 @@
+{
+  "ts": "2026-12-04T07:47:33.697Z",
+  "mandant": "seltmann-weiden",
+  "campaign_id": "weihnachten-2026-12-04-0841",
+  "version": 2,
+  "decision": "Überarbeiten",
+  "comment": "Bitte das Editorial Bild austauschen. Wir brauchen ein Bild, auf dem ein Produkt von Seltmann Weiden im oberen Drittel zu sehen ist",
+  "preview_url": "https://n8n.constancy.biz/webhook/newsletter-vorschau?mandant=seltmann-weiden&id=weihnachten-2026-12-04-0841-v2",
+  "html_file": "https://github.com/jeskoconstancy/newsletter-automation/blob/main/output/seltmann-weiden/weihnachten-2026-12-04-0841-v2.html",
+  "subject": "Weihnachten: Festliches Porzellan für den Advent",
+  "errors": 0,
+  "warnings": 5
+}
