@@ -230,7 +230,7 @@
       },
       {
         "name": "Story mit Schlussbild",
-        "blocks": "INTRO_TEXT_01 → EDITORIAL_CARD_01 → IMAGE_GRID_01 → TEXT_BLOCK_01 (fazit) → HERO_01",
+        "blocks": "HERO_01 - INTRO_TEXT_01 → EDITORIAL_CARD_01 → IMAGE_GRID_01 → TEXT_BLOCK_01 (fazit) → HERO_01",
         "when": "Marke/Story, saisonale Stimmung"
       },
       {
