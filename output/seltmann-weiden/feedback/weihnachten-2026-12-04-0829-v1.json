@@ -1,0 +1,13 @@
+{
+  "ts": "2026-12-04T07:32:26.460Z",
+  "mandant": "seltmann-weiden",
+  "campaign_id": "weihnachten-2026-12-04-0829",
+  "version": 1,
+  "decision": "Überarbeiten",
+  "comment": "Bitte das erste Bild austauschen",
+  "preview_url": "https://n8n.constancy.biz/webhook/newsletter-vorschau?mandant=seltmann-weiden&id=weihnachten-2026-12-04-0829-v1",
+  "html_file": "https://github.com/jeskoconstancy/newsletter-automation/blob/main/output/seltmann-weiden/weihnachten-2026-12-04-0829-v1.html",
+  "subject": "Weihnachten mit Seltmann Weiden",
+  "errors": 0,
+  "warnings": 5
+}
