@@ -1,0 +1,13 @@
+{
+  "ts": "2026-12-04T08:12:46.274Z",
+  "mandant": "seltmann-weiden",
+  "campaign_id": "sonderangebote-2026-12-04-0910",
+  "version": 1,
+  "decision": "Freigeben",
+  "comment": "",
+  "preview_url": "https://n8n.constancy.biz/webhook/newsletter-vorschau?mandant=seltmann-weiden&id=sonderangebote-2026-12-04-0910-v1",
+  "html_file": "https://github.com/jeskoconstancy/newsletter-automation/blob/main/output/seltmann-weiden/sonderangebote-2026-12-04-0910-v1.html",
+  "subject": "Seltmann Weiden: Sonderangebote entdecken",
+  "errors": 0,
+  "warnings": 5
+}
