@@ -1,0 +1,13 @@
+{
+  "ts": "2026-12-04T08:16:20.939Z",
+  "mandant": "seltmann-weiden",
+  "campaign_id": "weihnachtliches-geschirr-2026-12-04-0913",
+  "version": 1,
+  "decision": "Überarbeiten",
+  "comment": "Bitte einmal den Text im Editorial anpassen",
+  "preview_url": "https://n8n.constancy.biz/webhook/newsletter-vorschau?mandant=seltmann-weiden&id=weihnachtliches-geschirr-2026-12-04-0913-v1",
+  "html_file": "https://github.com/jeskoconstancy/newsletter-automation/blob/main/output/seltmann-weiden/weihnachtliches-geschirr-2026-12-04-0913-v1.html",
+  "subject": "Weihnachtliches Geschirr für festliche Tische",
+  "errors": 0,
+  "warnings": 5
+}
