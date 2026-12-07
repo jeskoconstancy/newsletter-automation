@@ -1,0 +1,13 @@
+{
+  "ts": "2026-12-07T07:36:30.278Z",
+  "mandant": "seltmann-weiden",
+  "campaign_id": "auslaufsortiment-2026-12-07-0826",
+  "version": 2,
+  "decision": "Überarbeiten",
+  "comment": "bei den drei Bildern nebeneinander das mittlere Bild anpassen und den letzten text ganz unten emotionaler",
+  "preview_url": "https://n8n.constancy.biz/webhook/newsletter-vorschau?mandant=seltmann-weiden&id=auslaufsortiment-2026-12-07-0826-v2",
+  "html_file": "https://github.com/jeskoconstancy/newsletter-automation/blob/main/output/seltmann-weiden/auslaufsortiment-2026-12-07-0826-v2.html",
+  "subject": "Auslaufsortiment: Serien jetzt reduziert",
+  "errors": 0,
+  "warnings": 5
+}
